@@ -1,0 +1,55 @@
+{
+  "karnataka": {
+    "bangalore": {
+      "1BHK": {"avg_rent": 18000, "max_deposit_months": 3, "notice_days": 30},
+      "2BHK": {"avg_rent": 28000, "max_deposit_months": 3, "notice_days": 30},
+      "3BHK": {"avg_rent": 40000, "max_deposit_months": 3, "notice_days": 30},
+      "PG": {"avg_rent": 12000, "max_deposit_months": 2, "notice_days": 15}
+    },
+    "mysore": {
+      "1BHK": {"avg_rent": 10000, "max_deposit_months": 3, "notice_days": 30},
+      "2BHK": {"avg_rent": 15000, "max_deposit_months": 3, "notice_days": 30},
+      "PG": {"avg_rent": 8000, "max_deposit_months": 2, "notice_days": 15}
+    }
+  },
+  "maharashtra": {
+    "mumbai": {
+      "1BHK": {"avg_rent": 35000, "max_deposit_months": 2, "notice_days": 30},
+      "2BHK": {"avg_rent": 60000, "max_deposit_months": 2, "notice_days": 30},
+      "3BHK": {"avg_rent": 90000, "max_deposit_months": 2, "notice_days": 30},
+      "PG": {"avg_rent": 18000, "max_deposit_months": 1, "notice_days": 15}
+    },
+    "pune": {
+      "1BHK": {"avg_rent": 15000, "max_deposit_months": 3, "notice_days": 30},
+      "2BHK": {"avg_rent": 22000, "max_deposit_months": 3, "notice_days": 30},
+      "PG": {"avg_rent": 10000, "max_deposit_months": 2, "notice_days": 15}
+    }
+  },
+  "delhi": {
+    "delhi": {
+      "1BHK": {"avg_rent": 20000, "max_deposit_months": 2, "notice_days": 30},
+      "2BHK": {"avg_rent": 35000, "max_deposit_months": 2, "notice_days": 30},
+      "3BHK": {"avg_rent": 50000, "max_deposit_months": 2, "notice_days": 30},
+      "PG": {"avg_rent": 12000, "max_deposit_months": 1, "notice_days": 15}
+    },
+    "gurgaon": {
+      "1BHK": {"avg_rent": 22000, "max_deposit_months": 2, "notice_days": 30},
+      "2BHK": {"avg_rent": 38000, "max_deposit_months": 2, "notice_days": 30},
+      "PG": {"avg_rent": 14000, "max_deposit_months": 1, "notice_days": 15}
+    }
+  },
+  "tamil nadu": {
+    "chennai": {
+      "1BHK": {"avg_rent": 14000, "max_deposit_months": 3, "notice_days": 30},
+      "2BHK": {"avg_rent": 22000, "max_deposit_months": 3, "notice_days": 30},
+      "PG": {"avg_rent": 9000, "max_deposit_months": 2, "notice_days": 15}
+    }
+  },
+  "telangana": {
+    "hyderabad": {
+      "1BHK": {"avg_rent": 16000, "max_deposit_months": 2, "notice_days": 30},
+      "2BHK": {"avg_rent": 25000, "max_deposit_months": 2, "notice_days": 30},
+      "PG": {"avg_rent": 10000, "max_deposit_months": 1, "notice_days": 15}
+    }
+  }
+}
